@@ -7,10 +7,9 @@ const Navbar = () =>{
           <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
             
             {/* Columna 1: Logo y Eslogan */}
-            <div className="col-span-1 md:col-span-2">
-              <div className="text-3xl font-black tracking-tighter italic mb-6">
-                MORAY<span className="text-orange-500">.</span>
-              </div>
+              <div className="col-span-1 md:col-span-2 ">
+          <img src="https://pub-d8c6085cffe8432ebd5f07c4c318d78c.r2.dev/logo-moray-restaurante-competo.svg" className="h-15 md:h-20 w-auto " alt="Logo Moray" />
+        
               <p className="text-zinc-500 max-w-sm text-sm leading-relaxed">
                 Redefiniendo la cocina de peruana desde Antofagasta, Chile. 
               </p>
@@ -20,8 +19,8 @@ const Navbar = () =>{
             <div>
               <h4 className="text-white font-bold uppercase text-xs tracking-[0.2em] mb-6">Explorar</h4>
               <ul className="space-y-4 text-zinc-500 text-sm">
-                <li><NavLink href="https://www.facebook.com/profile.php?id=61554033836833&sk=mentions" className="hover:text-orange-500 transition-colors">Menciones en Fb</NavLink></li>
-                <li><NavLink href="https://www.facebook.com/profile.php?id=61554033836833&sk=reviews" className="hover:text-orange-500 transition-colors">Opiniones en Fb</NavLink></li>
+                <li><NavLink href="https://www.facebook.com/profile.php?id=61554033836833&sk=mentions" className="hover:text-orange-500 transition-colors" external>Menciones en Fb</NavLink></li>
+                <li><NavLink href="https://www.facebook.com/profile.php?id=61554033836833&sk=reviews" className="hover:text-orange-500 transition-colors" external>Opiniones en Fb</NavLink></li>
 
               </ul>
             </div>
@@ -35,7 +34,7 @@ const Navbar = () =>{
               © 2026 MORAY RESTAURANTE. TODOS LOS DERECHOS RESERVADOS.
             </p>
             <div className="flex gap-8 text-[10px] text-zinc-600 font-bold uppercase tracking-widest">
-              <span>Diseñado por Bartolomé Sogo</span>
+                <NavLink href="https://www.facebook.com/linbarsogo/" className="hover:text-orange-500 transition-colors" external>Diseñado por Bartolome Sogo</NavLink>
             </div>
           </div>
         </div>

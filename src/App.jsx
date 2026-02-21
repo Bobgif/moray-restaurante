@@ -7,7 +7,7 @@ function App() {
       <Navbar/>
 
       {/* SECCIÓN HERO (BIENVENIDA) */}
-      <main  className="flex flex-col items-center justify-center text-center mt-20 px-4 py-12">
+      <main  className="flex flex-col items-center justify-center text-center pt-24 px-4 py-12">
         <span className="text-orange-500 font-bold tracking-[0.3em] uppercase text-xs mb-4">
           Experiencia Culinaria Única
         </span>
@@ -20,18 +20,18 @@ function App() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 w-full justify-center items-center">
        
-          <NavLink href="https://drive.google.com/file/d/1E6Vk2I_dHHv4IZkQYqX45XpErw5VvCWO/view?usp=sharing" 
+          <NavLink href="https://moraydrive.bartolomesogo.com/" 
             external 
             className="border border-zinc-700 hover:bg-zinc-800 px-8 py-4 rounded-lg font-bold transition-all text-white inline-block text-center"
 >
-  Descargar la Carta
+  Ver la Carta
 </NavLink>
 
           <NavLink 
 href='https://drive.google.com/drive/folders/1ylmuCKaEOEsFUs01JlDF8aeeyKWkmi7I?usp=drive_link'  external 
   className="border border-zinc-700 hover:bg-zinc-800 px-8 py-4 rounded-lg font-bold transition-all text-white inline-block text-center"
 >
-  Descarga el Menú
+  Ver el Menú Diario
 </NavLink>
          
         </div>
@@ -45,9 +45,9 @@ href='https://drive.google.com/drive/folders/1ylmuCKaEOEsFUs01JlDF8aeeyKWkmi7I?u
               <h2 className="text-orange-500 font-bold tracking-widest uppercase text-xs mb-2">Nuestra Selección</h2>
               <p className="text-4xl font-black text-white italic">Platos Destacados</p>
             </div>
-            <a href="#" className="text-zinc-500 hover:text-white text-sm uppercase tracking-widest transition-colors mt-4 md:mt-0">
+            {/*<a href="#" className="text-zinc-500 hover:text-white text-sm uppercase tracking-widest transition-colors mt-4 md:mt-0">
               Ver carta completa →
-            </a>
+            </a>*/}
           </div>
 
           {/* Grid de Platos */}
@@ -56,42 +56,42 @@ href='https://drive.google.com/drive/folders/1ylmuCKaEOEsFUs01JlDF8aeeyKWkmi7I?u
             <div className="group cursor-pointer">
               <div className="overflow-hidden rounded-2xl bg-zinc-900 aspect-square mb-4">
                 <img 
-                  src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&q=80&w=800" 
-                  alt="Plato Moray" 
-                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110"
+                  src="https://pub-d8c6085cffe8432ebd5f07c4c318d78c.r2.dev/pulpo-a-la-parrilla-moray-cocina-peruana-antofagasta.webp" 
+                  alt="Pulpo a la parrilla cocina peruana en Chile" 
+                  className="w-full h-full object-cover  group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110"
                 />
               </div>
-              <h3 className="text-xl font-bold text-white">Ceviche de la Casa</h3>
-              <p className="text-zinc-500 text-sm mt-1 italic">Pesca del día, leche de tigre cremosa y ají limo.</p>
-              <p className="text-orange-500 font-bold mt-2">$45.000</p>
+              <h3 className="text-xl font-bold text-white">Pulpo a la Parilla</h3>
+              <p className="text-zinc-500 text-sm mt-1 italic">Pulpo grill con papas y verduras.</p>
+              <p className="text-orange-500 font-bold mt-2">$17.000</p>
             </div>
 
             {/* Plato 2 */}
             <div className="group cursor-pointer">
               <div className="overflow-hidden rounded-2xl bg-zinc-900 aspect-square mb-4">
                 <img 
-                  src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=800" 
-                  alt="Plato Moray" 
-                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110"
+                  src="https://pub-d8c6085cffe8432ebd5f07c4c318d78c.r2.dev/lomo-a-lo-pobre.webp" 
+                  alt="Lomo a lo pobre comida peruana en Chile" 
+                  className="w-full h-full object-cover  group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110"
                 />
               </div>
-              <h3 className="text-xl font-bold text-white">Lomo Saltado Premium</h3>
-              <p className="text-zinc-500 text-sm mt-1 italic">Cortes de lomo fino, cebollas caramelizadas y toque ahumado.</p>
-              <p className="text-orange-500 font-bold mt-2">$58.000</p>
+              <h3 className="text-xl font-bold text-white">Lomo a lo pobre</h3>
+              <p className="text-zinc-500 text-sm mt-1 italic">200g de medallón de lomo con guarnición.</p>
+              <p className="text-orange-500 font-bold mt-2">$16.500</p>
             </div>
 
             {/* Plato 3 */}
             <div className="group cursor-pointer">
               <div className="overflow-hidden rounded-2xl bg-zinc-900 aspect-square mb-4">
                 <img 
-                  src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&q=80&w=800" 
-                  alt="Plato Moray" 
-                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110"
+                  src="https://pub-d8c6085cffe8432ebd5f07c4c318d78c.r2.dev/saltado-de-carne.webp" 
+                  alt="Saltado de carne, sazon peruana en Chile antofagasta" 
+                  className="w-full h-full object-cover  group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110"
                 />
               </div>
-              <h3 className="text-xl font-bold text-white">Anticuchos de Autor</h3>
-              <p className="text-zinc-500 text-sm mt-1 italic">Corazón de res marinado en ají panca y especias secretas.</p>
-              <p className="text-orange-500 font-bold mt-2">$38.000</p>
+              <h3 className="text-xl font-bold text-white">Lomo Saltado</h3>
+              <p className="text-zinc-500 text-sm mt-1 italic">150g de carne con arroz chaufa y papas fritas.</p>
+              <p className="text-orange-500 font-bold mt-2">$9.9000</p>
             </div>
           </div>
         </div>
