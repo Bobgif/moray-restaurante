@@ -61,7 +61,7 @@ href='https://drive.google.com/drive/folders/1ylmuCKaEOEsFUs01JlDF8aeeyKWkmi7I?u
                   className="w-full h-full object-cover  group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110"
                 />
               </div>
-              <h3 className="text-xl font-bold text-white">Pulpo a la Parilla</h3>
+              <h3 className="text-xl font-bold text-white">Pulpo a la Parrilla</h3>
               <p className="text-zinc-500 text-sm mt-1 italic">Pulpo grill con papas y verduras.</p>
               <p className="text-orange-500 font-bold mt-2">$17.000</p>
             </div>
@@ -113,20 +113,23 @@ href='https://drive.google.com/drive/folders/1ylmuCKaEOEsFUs01JlDF8aeeyKWkmi7I?u
                 <div className="group">
                   <p className="text-zinc-500 uppercase text-xs font-bold tracking-widest mb-1">Dirección</p>
                   <p className="text-xl text-white font-medium group-hover:text-orange-500 transition-colors">
-                    Cap. Carlos Condell 2787, Antofagasta <br /> Antofagasta, Chile
+                    Capitán Carlos Condell 2794 <br /> Antofagasta, Chile
                   </p>
                 </div>
 
                 <div className="group">
                   <p className="text-zinc-500 uppercase text-xs font-bold tracking-widest mb-1">Horarios</p>
                   <p className="text-xl text-white font-medium">Lunes a Sábado</p>
-                  <p className="text-zinc-400">10:00 AM — 6:00 PM</p>
+                  <p className="text-zinc-400">12:00 AM — 22:00 PM</p><br />
+                  <p className="text-xl text-white font-medium">Domingos:</p> 
+                  <p className="text-zinc-400">12:00 AM — 18:00 PM</p>
                 </div>
+
 
                 <div className="group">
                   <p className="text-zinc-500 uppercase text-xs font-bold tracking-widest mb-1">Reservas</p>
                   <p className="text-2xl text-orange-500 font-black tracking-tighter hover:scale-105 inline-block transition-transform cursor-pointer" alt="numero telefonico de Restaurante Moray">
-                    +56 9 90208090
+                    +56 9 93697841
                   </p>
                 </div>
               </div>
