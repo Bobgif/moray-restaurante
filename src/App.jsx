@@ -9,11 +9,11 @@ function App() {
       {/* SECCIÓN HERO (BIENVENIDA) */}
       <main  className="flex flex-col items-center justify-center text-center pt-24 px-4 py-12">
         <span className="text-orange-500 font-bold tracking-[0.3em] uppercase text-xs mb-4">
-          Experiencia Culinaria Única
+          Moray Cocina Peruana 
         </span>
-        <h1 className="text-6xl md:text-8xl font-black mb-6 tracking-tighter">
-          SABORES QUE <br /> 
-          <span className="text-orange-500 italic">INSPIRAN</span>
+        <h1 className="text-4xl sm:text-8xl  font-black mb-6 tracking-tighter">
+          Restaurante Peruano<br /> 
+          <span className="text-orange-500 italic"> en ANTOFAGASTA</span>
         </h1>
         <p className="max-w-xl text-zinc-400 text-lg mb-10">
           En Moray, fusionamos la tradición ancestral con técnicas modernas para crear platos que cuentan una historia en cada bocado.
@@ -28,7 +28,7 @@ function App() {
 </NavLink>
 
           <NavLink 
-href='https://drive.google.com/drive/folders/1ylmuCKaEOEsFUs01JlDF8aeeyKWkmi7I?usp=drive_link'  external 
+href='https://canva.link/moraycocinaperuana'  external 
   className="border border-zinc-700 hover:bg-zinc-800 px-8 py-4 rounded-lg font-bold transition-all text-white inline-block text-center"
 >
   Ver el Menú Diario
@@ -63,7 +63,7 @@ href='https://drive.google.com/drive/folders/1ylmuCKaEOEsFUs01JlDF8aeeyKWkmi7I?u
               </div>
               <h3 className="text-xl font-bold text-white">Pulpo a la Parrilla</h3>
               <p className="text-zinc-500 text-sm mt-1 italic">Pulpo grill con papas y verduras.</p>
-              <p className="text-orange-500 font-bold mt-2">$17.000</p>
+              <p className="text-orange-500 font-bold mt-2">$21.990</p>
             </div>
 
             {/* Plato 2 */}
@@ -91,7 +91,7 @@ href='https://drive.google.com/drive/folders/1ylmuCKaEOEsFUs01JlDF8aeeyKWkmi7I?u
               </div>
               <h3 className="text-xl font-bold text-white">Lomo Saltado</h3>
               <p className="text-zinc-500 text-sm mt-1 italic">150g de carne con arroz chaufa y papas fritas.</p>
-              <p className="text-orange-500 font-bold mt-2">$9.9000</p>
+              <p className="text-orange-500 font-bold mt-2">$9.900</p>
             </div>
           </div>
         </div>
@@ -120,9 +120,9 @@ href='https://drive.google.com/drive/folders/1ylmuCKaEOEsFUs01JlDF8aeeyKWkmi7I?u
                 <div className="group">
                   <p className="text-zinc-500 uppercase text-xs font-bold tracking-widest mb-1">Horarios</p>
                   <p className="text-xl text-white font-medium">Lunes a Sábado</p>
-                  <p className="text-zinc-400">12:00 AM — 22:00 PM</p><br />
+                  <p className="text-zinc-400">12:00 PM — 22:00 PM</p><br />
                   <p className="text-xl text-white font-medium">Domingos:</p> 
-                  <p className="text-zinc-400">12:00 AM — 18:00 PM</p>
+                  <p className="text-zinc-400">12:00 PM — 18:00 PM</p>
                 </div>
 
 
@@ -145,7 +145,7 @@ href='https://drive.google.com/drive/folders/1ylmuCKaEOEsFUs01JlDF8aeeyKWkmi7I?u
             </div>
 
             {/* Mapa de Google Maps */}
-            <div className="w-full h-[500px] rounded-3xl overflow-hidden grayscale contrast-125 hover:grayscale-0 transition-all duration-700 shadow-2xl border border-zinc-800">
+            <div className="w-full h-[500px] rounded-3xl overflow-hidden contrast-125 hover:grayscale-0 transition-all duration-700 shadow-2xl border border-zinc-800">
             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3654.7923286132173!2d-70.3975149894093!3d-23.647607164677122!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x96afd5002c88f583%3A0xd792c4c5b23ac7ca!2sRestaurant%20Moray%20(Cocina%20Peruana)!5e0!3m2!1ses!2sus!4v1767718058352!5m2!1ses!2sus" 
               width="100%" 
               height="100%"

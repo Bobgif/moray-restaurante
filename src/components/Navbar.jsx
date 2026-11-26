@@ -48,7 +48,7 @@ const Navbar = () => {
         <div className="flex items-center gap-4">
           {/* CAMBIO 3: Comentarios erróneos removidos del className y padding ajustado a py-1.5 */}
           <a 
-            href="https://wa.me/56993697841?text=Hola%20Moray%2C%20quisiera%20hacer%20una%20reserva%20vengo%20desde%20la%20web" 
+            href="https://wa.me/56993697841?text=Hola,%20quiero%20hacer%20una%20reserva%20o%20un%20pedido%20en%20Moray" 
             target="_blank" 
             rel="noopener noreferrer"
             className="bg-green-600 hover:bg-green-700 text-white rounded-full transition-all flex items-center justify-center md:px-4 md:py-1.5 md:text-xs font-bold uppercase w-10 h-10 md:w-auto md:h-auto"
