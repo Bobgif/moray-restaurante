@@ -20,7 +20,7 @@ function App() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 w-full justify-center items-center">
        
-          <NavLink href="https://moraydrive.bartolomesogo.com/" 
+          <NavLink href="https://moraycocinaperuana.com/carta-moray.pdf" 
             external 
             className="border border-zinc-700 hover:bg-zinc-800 px-8 py-4 rounded-lg font-bold transition-all text-white inline-block text-center"
 >
